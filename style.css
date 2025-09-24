@@ -1,0 +1,124 @@
+/* Structure changes */
+.card-white
+{
+    background-color: white;
+    padding: 40px;
+    margin: 20px 0px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+    border-radius: 4px;
+    text-align: center;
+}
+
+.container
+{
+    width: 700px;
+    margin: 40px auto;
+}
+
+@media (max-width: 720px)
+{
+    .container
+    {
+        width: 500px;
+    }
+}
+
+@media (max-width: 540px)
+{
+    .container
+    {
+        width: 375px;
+    }
+}
+
+
+/* Element changes */
+
+body
+{
+    background-color: #E0E1DD;
+    color: #0D1B2A;
+    font-family: "Roboto slab", serif;
+    font-size: 16px;
+    line-height: normal;
+    font-weight: normal;
+}
+h1, h2, h3
+{
+    font-family: "Roboto", sans-serif;
+    line-height: 110%;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+h1
+{
+    font-size: 32px;
+    color: #778DA9;
+}
+h2
+{
+    font-size: 24px;
+    color: #415A77;
+}
+a
+{
+    text-decoration: none;
+    color: #1B263B;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+a:hover
+{
+    color: #415A77;
+}
+
+
+.img-circle
+{
+    border-radius: 50%;
+}
+
+.btn-blue
+{
+    background-color: #1B263B;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+.btn-blue:hover
+{
+    background-color: #415A77;
+    color: white;
+}
+
+.list-inline
+{
+    list-style: none;
+    padding-left: 0px;
+}
+
+.list-inline li
+{
+    display: inline;
+    padding: 10px;
+}
+
+.list-inline i
+{
+    font-size: 50px;
+    color: rgb(230, 230, 230);
+    transition: color 0.3s ease;
+}
+
+.list-inline i:hover
+{
+    color: #415A77;
+}
+
+
+/* Minor adjustments with IDs */
+#introduction p
+{
+    margin-bottom: 40px;
+}
